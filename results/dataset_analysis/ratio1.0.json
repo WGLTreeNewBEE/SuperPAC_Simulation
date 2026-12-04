@@ -1,0 +1,17 @@
+{
+  "period": "18-24",
+  "method": "Negative ratio 1.0",
+  "metrics": {
+    "accuracy": 0.5988,
+    "precision": 0.5238,
+    "recall": 0.8657,
+    "f1": 0.6527
+  },
+  "source": {
+    "type": "published_manuscript_metrics",
+    "table_label": "tab:negative_ratio_analysis",
+    "aggregation": "reported_summary",
+    "decimal_places": 4
+  },
+  "negative_to_positive_ratio": 1.0
+}

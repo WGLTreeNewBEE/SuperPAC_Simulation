@@ -1,0 +1,20 @@
+{
+  "format": "metrics-only publication snapshot",
+  "manuscript": "SuperPAC_TCSS",
+  "manuscript_source": "SuperPAC_journal/sections/04_experiments.tex",
+  "manuscript_sha256": "9758ed6a97900b6b6c0ce812f01295ec774b221846df02327599388945365756",
+  "aligned_on": "2026-12-04",
+  "result_files": 19,
+  "metric_rows": 28,
+  "metrics": [
+    "accuracy",
+    "precision",
+    "recall",
+    "f1"
+  ],
+  "precision": "Four decimal places as displayed in the manuscript. These are reported metrics, not reconstructed confusion matrices.",
+  "aggregation": "Main comparisons use the mean of three separately computed run metrics; auxiliary summaries retain their reported aggregation. No individual runs are reconstructed.",
+  "coverage": "Only experiments represented by existing result files are included. Missing models and experiments from the paper are not added.",
+  "raw_outputs": "Per-dyad predictions, rationales, profiles, responses, and legacy confusion counts are not included.",
+  "execution": "Metrics were transcribed from current LaTeX tables; no experiments or API calls were run."
+}

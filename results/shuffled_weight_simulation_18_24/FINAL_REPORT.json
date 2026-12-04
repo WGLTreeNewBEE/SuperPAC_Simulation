@@ -1,0 +1,33 @@
+{
+  "period": "18-24",
+  "baseline_stage3_test_metrics": {
+    "accuracy": 0.688,
+    "precision": 0.6943,
+    "recall": 0.821,
+    "f1": 0.7521
+  },
+  "shuffled_weight_metrics": {
+    "accuracy": 0.5653,
+    "precision": 0.6221,
+    "recall": 0.625,
+    "f1": 0.6236
+  },
+  "delta_vs_baseline": {
+    "accuracy": -0.1227,
+    "precision": -0.0722,
+    "recall": -0.196,
+    "f1": -0.1285
+  },
+  "source": {
+    "type": "published_manuscript_metrics",
+    "table_label": "tab:decision_logic_reliability",
+    "aggregation": "reported_summary",
+    "decimal_places": 4
+  },
+  "reference_source": {
+    "type": "published_manuscript_metrics",
+    "table_label": "tab:acc",
+    "aggregation": "mean_of_three_run_metrics",
+    "decimal_places": 4
+  }
+}

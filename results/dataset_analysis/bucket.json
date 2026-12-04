@@ -1,0 +1,56 @@
+[
+  {
+    "period": "18-24",
+    "method": "bucket_01_train_lt5",
+    "metrics": {
+      "accuracy": 0.6978,
+      "precision": 0.7027,
+      "recall": 0.9043,
+      "f1": 0.7909
+    },
+    "source": {
+      "type": "published_manuscript_metrics",
+      "table_label": "tab:data_volume_analysis",
+      "aggregation": "reported_summary",
+      "decimal_places": 4
+    },
+    "bucket": "bucket_01_train_lt5",
+    "bucket_definition": "train_count < 5"
+  },
+  {
+    "period": "18-24",
+    "method": "bucket_02_train_5_10",
+    "metrics": {
+      "accuracy": 0.6375,
+      "precision": 0.6364,
+      "recall": 0.7955,
+      "f1": 0.7071
+    },
+    "source": {
+      "type": "published_manuscript_metrics",
+      "table_label": "tab:data_volume_analysis",
+      "aggregation": "reported_summary",
+      "decimal_places": 4
+    },
+    "bucket": "bucket_02_train_5_10",
+    "bucket_definition": "train_count = 5-10"
+  },
+  {
+    "period": "18-24",
+    "method": "bucket_03_train_gt10",
+    "metrics": {
+      "accuracy": 0.6549,
+      "precision": 0.6216,
+      "recall": 0.807,
+      "f1": 0.7023
+    },
+    "source": {
+      "type": "published_manuscript_metrics",
+      "table_label": "tab:data_volume_analysis",
+      "aggregation": "reported_summary",
+      "decimal_places": 4
+    },
+    "bucket": "bucket_03_train_gt10",
+    "bucket_definition": "train_count > 10"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "period": "10-16",
+  "results": {
+    "logistic": {
+      "accuracy": 0.5012,
+      "precision": 0.6393,
+      "recall": 0.5867,
+      "f1": 0.6119
+    },
+    "xgboost": {
+      "accuracy": 0.5035,
+      "precision": 0.6462,
+      "recall": 0.5727,
+      "f1": 0.6072
+    },
+    "rule_only": {
+      "accuracy": 0.5798,
+      "precision": 0.6865,
+      "recall": 0.6865,
+      "f1": 0.6865
+    }
+  },
+  "source": {
+    "type": "published_manuscript_metrics",
+    "table_label": "tab:acc",
+    "aggregation": "mean_of_three_run_metrics",
+    "decimal_places": 4
+  }
+}

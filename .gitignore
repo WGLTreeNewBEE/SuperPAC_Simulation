@@ -1,0 +1,18 @@
+# Local credentials and environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Input records and generated execution detail are not part of the metrics release.
+/data/
+**/*predictions*.csv
+**/false_positives.json
+**/false_negatives.json
+**/positive_cases.json
+**/negative_cases.json
+*.log

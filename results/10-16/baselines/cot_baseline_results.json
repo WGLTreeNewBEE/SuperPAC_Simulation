@@ -1,0 +1,16 @@
+{
+  "period": "10-16",
+  "method": "GPT-4o CoT (few-shot)",
+  "metrics": {
+    "accuracy": 0.5603,
+    "precision": 0.754,
+    "recall": 0.5108,
+    "f1": 0.609
+  },
+  "source": {
+    "type": "published_manuscript_metrics",
+    "table_label": "tab:acc",
+    "aggregation": "mean_of_three_run_metrics",
+    "decimal_places": 4
+  }
+}

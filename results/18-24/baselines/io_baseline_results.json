@@ -1,0 +1,16 @@
+{
+  "period": "18-24",
+  "method": "GPT-4o IO",
+  "metrics": {
+    "accuracy": 0.408,
+    "precision": 0.2424,
+    "recall": 0.037,
+    "f1": 0.0643
+  },
+  "source": {
+    "type": "published_manuscript_metrics",
+    "table_label": "tab:acc",
+    "aggregation": "mean_of_three_run_metrics",
+    "decimal_places": 4
+  }
+}
